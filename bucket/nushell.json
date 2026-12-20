@@ -1,5 +1,5 @@
 {
-    "version": "0.117.0",
+    "version": "0.118.0",
     "description": "A new type of shell, written in Rust. It takes the best parts of other shells and adds a modern, structure-aware approach to the command line.",
     "homepage": "https://www.nushell.sh",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-x86_64-pc-windows-msvc.zip",
-            "hash": "8a135f25d3f22f1542107eb117e94628af35ce65402cbc098bfb26914227d3b2"
+            "url": "https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-x86_64-pc-windows-msvc.zip",
+            "hash": "6ba22579b3c2c9a4a7754b195f83469b2dc2106642f5cc9d880d26300a8978b0"
         }
     },
     "bin": "nu.exe",
